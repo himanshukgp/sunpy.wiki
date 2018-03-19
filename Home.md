@@ -59,11 +59,13 @@ We first segment the corona into narrow and concentric circular regions. Then we
 
 
 2. **MGN**
+
 EUV (Extreme Ultraviolet Images) images of the corona have a lot of details. While visual inspection, we start with a low-resolution image. To extract details in an entire image becomes a task of image processing. In MGN (Multiscale Gaussian Normalization) we first locally normalize image to standard deviation of one and mean zero. Then an arctan transformation is applied. We then take weighted mean of these images with various kernel sizes. Final image is a weighted average of this and a gamma transformed image.
 
    This has been implemented by [Cadair](http://github.com/Cadair), we want to port it to main branch and add tests and documentations. Though this implementation has some variations with its IDL implementation which we have to figure out. 
 
 3. **OCCULT-2**
+
 We have this method for automated detection of coronal loops. Oriental Coronal CUrved Loop Tracing(OCCULT) was developed in 2010 which would extract coronal loops as curved lines. This algorithm was applied to spacecraft images of magnetic loops, recorded with NASA spacecraft Transition Region And Coronal Explore (TRACE) in extreme ultra-violet wavelengths.
 
 	OCCULT-2 is an advanced version of this. OCCULT employed five control parameters while OCCULT-2 uses only two free parameters the lowpass filter and the minimum curvature radius to control the output. Noise is also handled by using a control factor which ignores faint structure below the base level. Thus, the new version of the code offers a simpler choice of control parameters for automated detection of structures. OCCULT-2 is described below in detail.
@@ -77,6 +79,7 @@ We have this method for automated detection of coronal loops. Oriental Coronal C
 	 Erasing of traced curve: Once a full loop has been traced, the loop area is set to zero within a half width of w = (n<sub>sm2</sub>/2 − 1), so that the area of a former detected loop is not used in the detection of subsequent loops. However, crossing loops can still be connected over a gap.
 
 4. **IMAGE RESAMPLING (DEFOREST)**
+
 Many steps of image data analysis, including image co-alignment, perspective reprojection of the solar surface, and compensation for solar rotation, require re-sampling original telescope image data under a distorting coordinate transformation. Image resampling is the process to convert an image from one coordinate system to other.As the coordinates are different so input and output will have different grid. An inverse mapping function is applied to the output grid, projecting it onto the input. The result is a resampling grid, specifying the locations at which the input is to be resampled. The input image is sampled at these points and the values are assigned to their respective output pixels. 
 
 	Re-sampling can be done using direct interpolation but this method is not very efficient. In [this paper](https://link.springer.com/content/pdf/10.1023/B:SOLA.0000021743.24248.b0.pdf) an optimised method using the padded ellipse of transformation to approximate the input sampling area for each output pixel, has been proposed. We have to update 
