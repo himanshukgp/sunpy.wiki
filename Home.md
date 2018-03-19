@@ -43,6 +43,7 @@ Here are some of my contributions to SunPy :
 
 ## About 
 Project: **Develop sunkit-image**
+
 Mentors: [Stuart Mumford](http://github.com/Cadair),  [Jack Ireland](https://github.com/wafels), [Nabil Freij](https://github.com/nabobalis), [Monica Bobra](https://github.com/mbobra)
 ## Abstract
 This project is to create foundations of the sunkit-image Sunpy affiliated package, to contain image processing routines and functionality specific to the analysis of solar physics data. The plan of this project is to complete implementations of MGN, NRGF, OCCULT-2 and deforest. Three of these have already been implemented, which have to be fine tuned, tested, documented and merged into sunkit-image repository.
