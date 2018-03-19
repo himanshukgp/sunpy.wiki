@@ -184,7 +184,7 @@ and also some other functions on formation of bidirectional loop.
 |July 9,2018 - July 22, 2018 ( 2 weeks )|<ul><li>Port the implementation of image resampling.</li><li>Discuss finer details of updating the implementation.</li></ul>|
 |July 23, 2018 - Aug 5,2018 ( 2 weeks )|<ul><li>Write tests and documentation for deforest implementation.</li><li>This period can be buffer for deforest implementation and testing.</li><li>Work on optional extras (soft morphological filtering).</li></ul>|
 |Aug 6, 2018 - Aug 14, 2018 (1 week )|<ul><li>Work on any leftover task.</li><li>Write tests for soft morphological filtering.</li></ul>|
-|
+
 
 ### Software packages to be used
 **Language:** Python, Cython
