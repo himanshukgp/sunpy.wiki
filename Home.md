@@ -54,7 +54,7 @@ This project is to create foundations of the sunkit-image Sunpy affiliated packa
 
 There is sharp decrease in brightness as we move radially away from solar core, this makes visualization of corona at few solar radii difficult. This problem is solved by Normalizing Radial Graded Filter(NRGF).
 
-	We first segment the corona into narrow and concentric circular 	regions. Then we calculate mean and deviation of intensity for each segment. Finally at every point on a segment, its mean intensity value is 			subtracted (thus removing the sharp radial gradient in brightness) from its value and then it is divided by deviation (to remove radially decreasing brightness contrast).In this way intensity at each point is calculated and the result is a final new image which is much uniformly bright at all its radii. This has been implemented for most parts by [wafels](https://github.com/wafels) through [this PR](https://github.com/sunpy/sunkit-image/pull/8). This is now a part of main repository and should be tested and documented.
+We first segment the corona into narrow and concentric circular regions. Then we calculate mean and deviation of intensity for each segment. Finally at every point on a segment, its mean intensity value is 			subtracted (thus removing the sharp radial gradient in brightness) from its value and then it is divided by deviation (to remove radially decreasing brightness contrast).In this way intensity at each point is calculated and the result is a final new image which is much uniformly bright at all its radii. This has been implemented for most parts by [wafels](https://github.com/wafels) through [this PR](https://github.com/sunpy/sunkit-image/pull/8). This is now a part of main repository and should be tested and documented.
 
 
 
