@@ -187,7 +187,7 @@ and also some other functions on formation of bidirectional loop.
 ## Timeline
 
 | Time Period        | Plan           |
-| ------------- | ------------- |
+| ----------- | ------------- |
 | April 23, 2018 - May 14, 2018 **(Community Bonding Period)**      |   <ul><li>Read and understand previous works in image on sunpy repository including rescale and transform.</li><li> Come up with ideas as to what can be moved to sunkit-image from sunpy core.</li><li>**Talk to mentors about details of image testing methods to be used.**</li><li>Read about setting and running CI and documentation.</li><li>Work on pseudo code for OCCULT-2 which has not been implemented as of yet.</li><li>Run IDL implementations.</li></ul>|
 | | **Part 1 starts** |
 | May 15, 2016 - May 21, 2016 ( 1 week ) | <ul><li>Work to setup CI and documentation running.</li><li>Port the already implemented code to main repository.</li></ul> |
