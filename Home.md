@@ -53,7 +53,10 @@ This project is to create foundations of the sunkit-image Sunpy affiliated packa
 
 1. **NRGF**
 
-   There is sharp decrease in brightness as we move radially away from solar core, this makes visualization of corona at few solar radii difficult. This problem is solved by Normalizing Radial Graded Filter(NRGF).
+   There is sharp decrease in brightness as we move radially away from solar core, this makes visualization of corona at few solar radii difficult. We want to have equal brightness throughout the loop to have better visualization. This problem is solved by Normalizing Radial Graded Filter(NRGF).
+
+   Removal of background in white light total brightness observations. Processing of total brightness image require creation of a background which is then subtracted from any image and we get its content. The background image we use is a long term average of the unpolarized component of the LASCO C2 data. NRGF is the implementation of this formula.
+	
 
    We first segment the corona into narrow and concentric circular regions. Then we calculate mean and deviation of intensity for each segment. Finally at every point on a segment, its mean intensity value is 			subtracted (thus removing the sharp radial gradient in brightness) from its value and then it is divided by deviation (to remove radially decreasing brightness contrast).In this way intensity at each point is calculated and the result is a final new image which is much uniformly bright at all its radii. This has been implemented for most parts by [wafels](https://github.com/wafels) through [this PR](https://github.com/sunpy/sunkit-image/pull/8). This is now a part of main repository and should be tested and documented.
 </ls>
@@ -61,9 +64,12 @@ This project is to create foundations of the sunkit-image Sunpy affiliated packa
 
 2. **MGN**
 
-   EUV (Extreme Ultraviolet Images) images of the corona have a lot of details. While visual inspection, we start with a low-resolution image. To extract details in an entire image becomes a task of image processing. In MGN (Multiscale Gaussian Normalization) we first locally normalize image to standard deviation of one and mean zero. Then an arctan transformation is applied. We then take weighted mean of these images with various kernel sizes. Final image is a weighted average of this and a gamma transformed image.
+   EUV (Extreme Ultraviolet Images) images of the corona have a lot of details. While visual inspection, we start with a low-resolution image. In EUV images for various reasons the display range is dominated by the large difference between dark regions and the small bright regions near, or at, the base of active regions.Most of our image content is dark and hidden. A quick and easy way to reveal features is by taking square root (Gamma Transformation) or log at all the points of an image. To extract details in an entire image becomes a task of image processing. 
 
-   This has been implemented by [Cadair](http://github.com/Cadair), we want to port it to main branch and add tests and documentations. Though this implementation has some variations with its IDL implementation which we have to figure out. 
+   In MGN (Multiscale Gaussian Normalization) we first locally normalize image to standard deviation of one and mean zero. Then an arctan transformation is applied. We then take weighted mean of these images with various kernel sizes. Final image is a weighted average of this and a gamma transformed image.
+
+   This has been implemented by [Cadair](http://github.com/Cadair) in [this PR](https://github.com/sunpy/sunpy/pull/1899), we want to port it to main branch and add tests and documentations. Though this implementation has some variations from its IDL implementation which we have to figure out. 
+
 
 
 
