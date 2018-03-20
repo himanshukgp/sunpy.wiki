@@ -34,40 +34,40 @@ Hello, I am Himanshu, a second year undergraduate student at IIT Kharagpur, Indi
 ### Links to Pull Requests
 
 Here are some of my contributions to SunPy :
-* `Merged`[Map Save Test][2]: In this PR I wrote a missing test for save method of map.This PR has been merged to the main branch.
+* `Merged`[Map Save Test][2]: In this PR I wrote a missing **test** for save method of map.This PR has been merged to the main branch.
 
 * `Merged`[Update Import][3]: I updated to an import to its new version. This PR is merged now.
 
 * `Merged`[Decorator to append and/or prepend doc strings][4] Sometimes we have to add same documentation at multiple points, we can use a decorator which will add a common docstring to all the functions which are decorated. This PR is merged now.
-* `Merged` [Adding  python setup.py test --figure-only][5] This PR adds support to the flag `--figure-only`. This flag along with `python setup.py test` triggers only those tests that create figures.
+* `Merged` [Adding  python setup.py test --figure-only][5] This PR adds support to the flag `--figure-only`. This flag along with **`python setup.py test`** triggers only those tests that create figures.
 
 ## About 
 Project: **Develop sunkit-image**
 
 Mentors: [Stuart Mumford](http://github.com/Cadair),  [Jack Ireland](https://github.com/wafels), [Nabil Freij](https://github.com/nabobalis), [Monica Bobra](https://github.com/mbobra)
 ## Abstract
-This project is to create foundations of the sunkit-image Sunpy affiliated package, to contain image processing routines and functionality specific to the analysis of solar physics data. The plan of this project is to complete implementations of MGN, NRGF, OCCULT-2 and deforest. Three of these have already been implemented, which have to be fine tuned, tested, documented and merged into sunkit-image repository.
+This project is to create foundations of the **sunkit-image** a **Sunpy** affiliated package, to contain **image processing** routines and functionality specific to the analysis of solar physics data. The plan of this project is to complete implementations of **MGN, NRGF, OCCULT-2** and **deforest**. Three of these have already been implemented, which have to be fine tuned, **tested**, **documented** and merged into main sunkit-image repository.
 
 ##  Problems and Motivation
 
 
 1. **NRGF**
 
-   There is sharp decrease in brightness as we move radially away from solar core, this makes visualization of corona at few solar radii difficult. We want to have equal brightness throughout the loop to have better visualization. This problem is solved by Normalizing Radial Graded Filter(NRGF).
+   There is sharp decrease in brightness as we move `radially away` from solar core, this makes visualization of corona at few solar radii difficult. We want to have equal brightness throughout the loop to have better visualization. This problem is solved by Normalizing Radial Graded Filter(NRGF).
 
    Removal of background in white light total brightness observations. Processing of total brightness image require creation of a background which is then subtracted from any image and we get its content. The background image we use is a long term average of the unpolarized component of the LASCO C2 data. NRGF is the implementation of this formula.
 
-	<center>I ′ (r, φ) = [I(r, φ) − I( r )<sub><φ></sub>] / σ( r )<sub><φ></sub></center>
+	**<center>I ′ (r, φ) = [I(r, φ) − I( r )<sub><φ></sub>] / σ( r )<sub><φ></sub></center>**
 
-   We first segment the corona into narrow and concentric circular regions. Then we calculate mean and deviation of intensity for each segment. Finally at every point on a segment, its mean intensity value is 			subtracted (thus removing the sharp radial gradient in brightness) from its value and then it is divided by deviation (to remove radially decreasing brightness contrast).In this way intensity at each point is calculated and the result is a final new image which is much uniformly bright at all its radii. This has been implemented for most parts by [wafels](https://github.com/wafels) through [this PR](https://github.com/sunpy/sunkit-image/pull/8). This is now a part of main repository and should be tested and documented.
+   We first segment the corona into narrow and `concentric circular regions`. Then we calculate mean and deviation of intensity for each segment. Finally at every point on a segment, its mean intensity value is 			subtracted (thus removing the sharp radial gradient in brightness) from its value and then it is divided by deviation (to remove radially decreasing brightness contrast).In this way intensity at each point is calculated and the result is a final new image which is much uniformly bright at all its radii. This has been implemented for most parts by [wafels](https://github.com/wafels) through [this PR](https://github.com/sunpy/sunkit-image/pull/8). This is now a part of main repository and should be tested and documented.
 </ls>
 
 
 2. **MGN**
 
-   EUV (Extreme Ultraviolet Images) images of the corona have a lot of details. While visual inspection, we start with a low-resolution image. In EUV images for various reasons the display range is dominated by the large difference between dark regions and the small bright regions near, or at, the base of active regions.Most of our image content is dark and hidden. A quick and easy way to reveal features is by taking square root (Gamma Transformation) or log at all the points of an image. To extract details in an entire image becomes a task of image processing. 
+   EUV (Extreme Ultraviolet Images) images of the corona have a lot of details. While visual inspection, we start with a low-resolution image. In EUV images for various reasons the display range is dominated by the large difference between dark regions and the small bright regions near, or at, the base of active regions. Most of our image content is dark and hidden. A quick and easy way to reveal features is by taking square root (Gamma Transformation) or log at all the points of an image. To extract details in an entire image becomes a task of image processing. 
 
-   In MGN (Multiscale Gaussian Normalization) we first locally normalize image to standard deviation of one and mean zero. Then an arctan transformation is applied. We then take weighted mean of these images with various kernel sizes. Final image is a weighted average of this and a gamma transformed image.
+   In MGN (Multiscale Gaussian Normalization) we first `locally normalize` image to standard deviation of one and mean zero. Then an `arctan` transformation is applied. We then take weighted mean of these images with various kernel sizes. Final image is a `weighted average` of this and a gamma transformed image.
 
    This has been implemented by [Cadair](http://github.com/Cadair) in [this PR](https://github.com/sunpy/sunpy/pull/1899), we want to port it to main branch and add tests and documentations. Though this implementation has some variations from its IDL implementation which we have to figure out. 
 
@@ -76,24 +76,24 @@ This project is to create foundations of the sunkit-image Sunpy affiliated packa
 
 3. **OCCULT-2**
 
-   We have this method for automated detection of coronal loops. Oriental Coronal CUrved Loop Tracing(OCCULT) was developed in 2010 which would extract coronal loops as curved lines. This algorithm was applied to spacecraft images of magnetic loops, recorded with NASA spacecraft Transition Region And Coronal Explore (TRACE) in extreme ultra-violet wavelengths.
+   We have this method for `automated detection of coronal loops`. Oriental Coronal CUrved Loop Tracing(OCCULT) was developed in 2010 which would extract coronal loops as curved lines. This algorithm was applied to spacecraft images of magnetic loops, recorded with NASA spacecraft Transition Region And Coronal Explore (TRACE) in extreme ultra-violet wavelengths.
 
-   OCCULT-2 is an advanced version of this. OCCULT employed five control parameters while OCCULT-2 uses only two free parameters the lowpass filter and the minimum curvature radius to control the output. Noise is also handled by using a control factor which ignores faint structure below the base level. Thus, the new version of the code offers a simpler choice of control parameters for automated detection of structures. OCCULT-2 is described below in detail.
+   OCCULT-2 is an advanced version of this. OCCULT employed five control parameters while OCCULT-2 uses only `two free parameters` the low-pass filter and the minimum curvature radius to control the output. `Noise` is also handled by using a control factor which ignores faint structure below the base level. Thus, the new version of the code offers a `simpler choice` of control parameters for automated detection of structures. Following are the steps involved in implementing OCCULT-2.
 	
-   Background Suppression: The median of the intensity values of all the pixels is taken and low intensity values which are less than this median value is set to a base value z<sub>min</sub> = z<sub>med</sub> × q<sub>med</sub> with q<sub>med</sub> being a selectable control parameter. The median value is a good estimate if content in the given image is limited to less than 50%. This new method is more efficient and flexible in suppressing faint background structures.
+   **Background Suppression**: The median of the intensity values of all the pixels is taken and low intensity values which are less than this median value is set to a base value z<sub>min</sub> = z<sub>med</sub> × q<sub>med</sub> with q<sub>med</sub> being a selectable control parameter. The median value is a good estimate if content in the given image is limited to less than 50%. This new method is more efficient and flexible in suppressing faint background structures.
 	 
-   High-pass and Low-pass filtering: A low-pass filter smoothes the data while a high pass filter enhances the fine structures within the image. It has been recommended in the paper to use a filter combination of n<sub>sm2</sub> = n<sub>sm1</sub> + 2 which yields the best result, where n<sub>sm1</sub> and n<sub>sm2</sub> represent boxcar smoothing constant for low pass and high pass respectively. So, we can calculate band pass filter using only one of n<sub>sm1</sub> or n<sub>sm2</sub>.
+   **High-pass and Low-pass filtering**: A low-pass filter smoothes the data while a high pass filter enhances the fine structures within the image. It has been recommended in the paper to use a filter combination of n<sub>sm2</sub> = n<sub>sm1</sub> + 2 which yields the best result, where n<sub>sm1</sub> and n<sub>sm2</sub> represent boxcar smoothing constant for low pass and high pass respectively. So, we can calculate band pass filter using only one of n<sub>sm1</sub> or n<sub>sm2</sub>.
 	 
-   Initialization and formation of Loop structure: The loop is initialised from the brightest point in the image, from there we move to first end point and then again from the starting point to other end point. Then we put these two paths as 1 curved path. After the curve is traced area of the loop is erased to zero. Then we repeat the entire process with the residual image until entire image is zeroed out or maximum number of curve traced is reached or when there is no more increase in detected structures with time. The purpose of taking brightest point first is that most dominant curves are traced first.
+   **Initialization and formation of Loop structure**: The loop is initialised from the `brightest point` in the image, from there we move to first end point and then again from the starting point to other end point. Then we put these two paths as 1 curved path. After the curve is traced area of the loop is erased to zero. Then we repeat the entire process with the residual image until entire image is zeroed out or maximum number of curve traced is reached or when there is no more increase in detected structures with time. The purpose of taking brightest point first is that most dominant curves are traced first.
 
-   Erasing of traced curve: Once a full loop has been traced, the loop area is set to zero within a half width of w = (n<sub>sm2</sub>/2 − 1), so that the area of a former detected loop is not used in the detection of subsequent loops. However, crossing loops can still be connected over a gap.
+   **Erasing of traced curve**: Once a full loop has been traced, the loop area is set to zero within a half width of w = (n<sub>sm2</sub>/2 − 1), so that the area of a former detected loop is not used in the detection of subsequent loops. However, crossing loops can still be connected over a gap.
 
 
 4. **IMAGE RESAMPLING (DEFOREST)**
 
-   Many steps of image data analysis, including image co-alignment, perspective reprojection of the solar surface, and compensation for solar rotation, require re-sampling original telescope image data under a distorting coordinate transformation. Image resampling is the process to convert an image from one coordinate system to other.As the coordinates are different so input and output will have different grid. An inverse mapping function is applied to the output grid, projecting it onto the input. The result is a resampling grid, specifying the locations at which the input is to be resampled. The input image is sampled at these points and the values are assigned to their respective output pixels. 
+   Many steps of image data analysis, including image co-alignment, perspective reprojection of the solar surface, and compensation for solar rotation, require re-sampling original telescope image data under a distorting `coordinate transformation`. Image resampling is the process to convert an image from one coordinate system to other. As the coordinates are different so input and output will have different grid. An inverse mapping function is applied to the output grid, projecting it onto the input. The result is a `resampling grid`, specifying the locations at which the input is to be resampled. The input image is sampled at these points and the values are assigned to their respective output pixels. 
 
-   Re-sampling can be done using direct interpolation but this method is not very efficient. In [this paper](https://link.springer.com/content/pdf/10.1023/B:SOLA.0000021743.24248.b0.pdf) an optimised method using the padded ellipse of transformation to approximate the input sampling area for each output pixel, has been proposed. We have to update 
+   Re-sampling can be done using `direct interpolation` but this method is not very efficient. In [this paper](https://link.springer.com/content/pdf/10.1023/B:SOLA.0000021743.24248.b0.pdf) an optimised method using the padded ellipse of transformation to approximate the input sampling area for each output pixel, has been proposed. We have to update 
  [this PR](https://github.com/astrofrog/reproject/pull/52) by [rubendv](https://github.com/rubendv) to the Astropy [image resampling](https://reproject.readthedocs.io/en/stable/) library. 
 ## Implementation Details
 
