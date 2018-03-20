@@ -59,7 +59,7 @@ This project is to create foundations of the **sunkit-image** a **Sunpy** affili
 
 	**<center>I ′ (r, φ) = [I(r, φ) − I( r )<sub><φ></sub>] / σ( r )<sub><φ></sub></center>**
 
-   We first segment the corona into narrow and `concentric circular regions`. Then we calculate mean and deviation of intensity for each segment. Finally at every point on a segment, its mean intensity value is 			subtracted (thus removing the sharp radial gradient in brightness) from its value and then it is divided by deviation (to remove radially decreasing brightness contrast).In this way intensity at each point is calculated and the result is a final new image which is much uniformly bright at all its radii. This has been implemented for most parts by [wafels](https://github.com/wafels) through [this PR](https://github.com/sunpy/sunkit-image/pull/8). This is now a part of main repository and should be tested and documented.
+   We first segment the corona into narrow and `concentric circular regions`. Then we calculate mean and deviation of intensity for each segment. Finally at every point on a segment, its mean intensity value is 			subtracted (thus removing the sharp radial gradient in brightness) from its value and then it is divided by deviation (to remove radially decreasing brightness contrast).In this way intensity at each point is calculated and the result is a final new image which is much uniformly bright at all its radii. This has been implemented for most parts by [Wafels](https://github.com/wafels) through [this PR](https://github.com/sunpy/sunkit-image/pull/8). This is now a part of main repository and should be tested and documented.
 <br/>
 
 
@@ -69,7 +69,7 @@ This project is to create foundations of the **sunkit-image** a **Sunpy** affili
 
    In MGN (Multiscale Gaussian Normalization) we first `locally normalize` image to standard deviation of one and mean zero. Then an `arctan` transformation is applied. We then take weighted mean of these images with various kernel sizes. Final image is a `weighted average` of this and a gamma transformed image.
 
-   This has been implemented by [Cadair](http://github.com/Cadair) in [this PR](https://github.com/sunpy/sunpy/pull/1899), we want to port it to main branch and add tests and documentations. Though this implementation has some variations from its IDL implementation which we have to figure out. 
+   This has been implemented by [Cadair](http://github.com/Cadair) in [this PR](https://github.com/sunpy/sunpy/pull/1899), we want to port it to main branch and add tests and documentations. There is also another implementation [here](https://git.ias.u-psud.fr/ebuchlin/aia-movie/blob/master/medocimage/mgn.py) by [Ebuchlin](https://github.com/ebuchlin). We have to compare both methods and maybe both can exist within this package.
 <br/>
 
 
@@ -188,10 +188,10 @@ and also some other functions on formation of bidirectional loop.
 
 | Time Period        | Plan           |
 | ----------- | ------------- |
-| April 23, 2018 - May 14, 2018 **(Community Bonding Period)**      |   <ul><li>Read and understand previous works in image on sunpy repository including rescale and transform.</li><li> Come up with ideas as to what can be moved to sunkit-image from sunpy core.</li><li>**Talk to mentors about details of image testing methods to be used.**</li><li>Read about setting and running CI and documentation.</li><li>Work on pseudo code for OCCULT-2 which has not been implemented as of yet.</li><li>Run IDL implementations.</li></ul>|
+| April 23, 2018 - May 14, 2018 **(Community Bonding Period)**      |   <ul><li>Read and understand previous works in image on sunpy repository including rescale and transform.</li><li> Come up with ideas as to what can be moved to sunkit-image from sunpy core.</li><li>**Talk to mentors about details of image testing methods to be used.**</li><li>Read about setting and running CI and documentation.</li><li>Work on pseudo code for OCCULT-2 which has not been implemented as of yet.</li><li>Run IDL implementations.</li><li>Work upon the details of implementation, decide where various utilities live.</li></ul>|
 | | **Part 1 starts** |
-| May 15, 2016 - May 21, 2016 <br/> ( 1 week ) | <ul><li>Work to setup CI and documentation running.</li><li>Port the already implemented code to main repository.</li></ul> |
-| May 21, 2018 -  June 3, 2018 <br/>( 2 weeks ) | <ul><li>Work upon the details of implementation, decide where various utilities live.</li><li>Compare with known implementations (IDL)</li><li>Write figure tests.</li></ul> |
+| May 15, 2018 - May 21, 2018 <br/> ( 1 week ) | <ul><li>Work to setup CI and documentation running.</li><li>Port the already implemented codes of MGN to main repository.</li><li>Check if it is in line with the original algorithm as suggested in the paper.</li><li>Figure out how [IDL](http://eagle.imaps.aber.ac.uk/mgn.pro) version is different from the paper.</li></ul> |
+| May 22, 2018 -  June 3, 2018 <br/>( 1 week ) | <ul><li>Port NRGF in main repository.</li><li>Decide upon the testing routine to be used and write image tests using the same.</li></ul> |
 |Jun 4,2018 - June 17, 2018 <br/>( 2 weeks )| <ul><li>Complete writing tests for MGN and NRGF, resolve errors if any which cause test errors.</li><li>Write detailed documentation and implementing examples.</li><li>This period can act as buffer.</li><li>Write functions and utilities for OCCULT-2 algorithm if time permits.</li></ul>|
 ||**Part 2 starts**|
 |Jun 18,2018 - July 1, 2018 <br/>( 2 weeks )|<ul><li>MGN and NRGF should be merged.</li><li>Implement all the utility functions for OCCULT-2.</li><li>Write tests if time permits.</li></ul>|
