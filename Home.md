@@ -62,7 +62,7 @@ This project is to create foundations of the **sunkit-image** a **Sunpy** affili
    We first segment the corona into narrow and `concentric circular regions`. Then we calculate mean and deviation of intensity for each segment. Finally at every point on a segment, its mean intensity value is 			subtracted (thus removing the sharp radial gradient in brightness) from its value and then it is divided by deviation (to remove radially decreasing brightness contrast).In this way intensity at each point is calculated and the result is a final new image which is much uniformly bright at all its radii. This has been implemented for most parts by [wafels](https://github.com/wafels) through [this PR](https://github.com/sunpy/sunkit-image/pull/8). This is now a part of main repository and should be tested and documented.
 </ls>
 
-
+<br/>
 2. **MGN**
 
    EUV (Extreme Ultraviolet Images) images of the corona have a lot of details. While visual inspection, we start with a low-resolution image. In EUV images for various reasons the display range is dominated by the large difference between dark regions and the small bright regions near, or at, the base of active regions. Most of our image content is dark and hidden. A quick and easy way to reveal features is by taking square root (Gamma Transformation) or log at all the points of an image. To extract details in an entire image becomes a task of image processing. 
@@ -73,7 +73,7 @@ This project is to create foundations of the **sunkit-image** a **Sunpy** affili
 
 
 
-
+<br/>
 3. **OCCULT-2**
 
    We have this method for `automated detection of coronal loops`. Oriental Coronal CUrved Loop Tracing(OCCULT) was developed in 2010 which would extract coronal loops as curved lines. This algorithm was applied to spacecraft images of magnetic loops, recorded with NASA spacecraft Transition Region And Coronal Explore (TRACE) in extreme ultra-violet wavelengths.
@@ -88,7 +88,7 @@ This project is to create foundations of the **sunkit-image** a **Sunpy** affili
 
    **Erasing of traced curve**: Once a full loop has been traced, the loop area is set to zero within a half width of w = (n<sub>sm2</sub>/2 − 1), so that the area of a former detected loop is not used in the detection of subsequent loops. However, crossing loops can still be connected over a gap.
 
-
+<br/>
 4. **IMAGE RESAMPLING (DEFOREST)**
 
    Many steps of image data analysis, including image co-alignment, perspective reprojection of the solar surface, and compensation for solar rotation, require re-sampling original telescope image data under a distorting `coordinate transformation`. Image resampling is the process to convert an image from one coordinate system to other. As the coordinates are different so input and output will have different grid. An inverse mapping function is applied to the output grid, projecting it onto the input. The result is a `resampling grid`, specifying the locations at which the input is to be resampled. The input image is sampled at these points and the values are assigned to their respective output pixels. 
@@ -96,7 +96,7 @@ This project is to create foundations of the **sunkit-image** a **Sunpy** affili
    Re-sampling can be done using `direct interpolation` but this method is not very efficient. In [this paper](https://link.springer.com/content/pdf/10.1023/B:SOLA.0000021743.24248.b0.pdf) an optimised method using the padded ellipse of transformation to approximate the input sampling area for each output pixel, has been proposed. We have to update 
  [this PR](https://github.com/astrofrog/reproject/pull/52) by [rubendv](https://github.com/rubendv) to the Astropy [image resampling](https://reproject.readthedocs.io/en/stable/) library. 
 ## Implementation Details
-
+<br/><br/>
 1. OCCULT-2
 The main function which takes in image and gives out a list containing list of tuples.
 
