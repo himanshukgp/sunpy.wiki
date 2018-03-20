@@ -150,7 +150,7 @@ def bp_filter(n_sm1,nsm_2):
 
 	Parameters
 	----------
-	figure: `numpy.ndarray`
+	image: `numpy.ndarray`
 	n_sm1: `int`
 	n_sm2: `int' (optional)
 
