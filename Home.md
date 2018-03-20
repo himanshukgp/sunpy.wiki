@@ -38,8 +38,8 @@ Here are some of my contributions to SunPy :
 
 * `Merged`[Update Import][3]: I updated to an import to its new version. This PR is merged now.
 
-* `Merged`[Decorator to append and/or prepend doc strings][4] Sometimes we have to add same documentation at multiple points, we can use a decorator which will add a common docstring to all the functions which are decorated. This PR is merged now.
-* `Merged` [Adding  python setup.py test --figure-only][5] This PR adds support to the flag `--figure-only`. This flag along with **`python setup.py test`** triggers only those tests that create figures.
+* `Merged`[Decorator to append and/or prepend doc strings][4]: Sometimes we have to add same documentation at multiple points, we can use a decorator which will add a common docstring to all the functions which are decorated. This PR is merged now.
+* `Merged` [Adding  python setup.py test --figure-only][5]: This PR adds support to the flag `--figure-only`. This flag along with **`python setup.py test`** triggers only those tests that create figures.
 
 ## About 
 Project: **Develop sunkit-image**
