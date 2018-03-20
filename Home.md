@@ -210,13 +210,13 @@ and also some other functions on formation of bidirectional loop.
 ## How I propose to complete the project:
 I previously had some exposure to Image processing tasks during a winter workshop organised in my college. I have grown a lot of interest in this field thereafter. There are lots of materials available online and I will approach to my mentor if I am stuck for long on a given problem. I also plan to discuss new implementation details with my mentors beforehand. 
 
-I will push to my pull requests regularly to keep my mentors updated on my work and blog every week as well. I will be available all the time for reviews and answer questions regarding my implementation.  I will also clearly explain everything in documentation so that it is easy to understand in future.
+I will push to my pull requests regularly to keep my mentors updated on my work and blog every week as well. I will be available all the time for reviews and answer questions regarding my implementation.  I will also clearly explain everything in documentation so that it is easy to understand in future. We know that sunkit-image is in its very nascent stage so I am very excited about how much we can
 
 I will also be available in future for any questioning related to my work.
 
 ## Benefits to the community:
- This project will add MGN, NRGF, OCCULT-2 and Image resampling in Sunkit-Image. We will also have CI and documentation up and running. We will also get some **testing routine** as we have in **Sunpy.**
- We have few libraries for image processing in sunpy itself. Their is a huge scope on this topic. There are numerous more algorithms which we can implement and fine tune to be available for users. This project will provide a base for sunkit-image. We will have similar kind of image testing  infrastructure that already exist in sunpy.
+ This project will add MGN, NRGF, OCCULT-2 and Image resampling in Sunkit-Image. We will also have CI and documentation up and running. We will also get some **testing routine** as we have in **Sunpy.** We will have tools to extract coronal loops and extract hidden features in white image through MGN.
+ We have few libraries for image processing in sunpy itself. Their is a huge scope on this topic. There are numerous more algorithms which we can implement and fine tune to be available for users. This project will provide a base for sunkit-image. 
 
 ## GSoC
 
