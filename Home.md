@@ -57,7 +57,7 @@ This project is to create foundations of the **sunkit-image** a **Sunpy** affili
 
    Removal of background in white light total brightness observations. Processing of total brightness image require creation of a background which is then subtracted from any image and we get its content. The background image we use is a long term average of the unpolarized component of the LASCO C2 data. NRGF is the implementation of this formula.
 
-	**<center>I ′ (r, φ) = [I(r, φ) − I( r )<sub><φ></sub>] / σ( r )<sub><φ></sub></center>**
+	**<center>I ′ (r, φ) = [ I(r, φ) − I( r )<sub><φ></sub> ] / σ( r )<sub><φ></sub></center>**
 
    We first segment the corona into narrow and `concentric circular regions`. Then we calculate mean and deviation of intensity for each segment. Finally at every point on a segment, its mean intensity value is 			subtracted (thus removing the sharp radial gradient in brightness) from its value and then it is divided by deviation (to remove radially decreasing brightness contrast).In this way intensity at each point is calculated and the result is a final new image which is much uniformly bright at all its radii. This has been implemented for most parts by [Wafels](https://github.com/wafels) through [this PR](https://github.com/sunpy/sunkit-image/pull/8). This is now a part of main repository and should be tested and documented.
 <br/>
