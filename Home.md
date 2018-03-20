@@ -190,15 +190,15 @@ and also some other functions on formation of bidirectional loop.
 | ----------- | ------------- |
 | April 23, 2018 - May 14, 2018 **(Community Bonding Period)**      |   <ul><li>Read and understand previous works in image on sunpy repository including rescale and transform.</li><li> Come up with ideas as to what can be moved to sunkit-image from sunpy core.</li><li>**Talk to mentors about details of image testing methods to be used.**</li><li>Read about setting and running CI and documentation.</li><li>Work on pseudo code for OCCULT-2 which has not been implemented as of yet.</li><li>Run IDL implementations.</li></ul>|
 | | **Part 1 starts** |
-| May 15, 2016 - May 21, 2016    ( 1 week ) | <ul><li>Work to setup CI and documentation running.</li><li>Port the already implemented code to main repository.</li></ul> |
-| May 21, 2018 -  June 3, 2018 ( 2 weeks ) | <ul><li>Work upon the details of implementation, decide where various utilities live.</li><li>Compare with known implementations (IDL)</li><li>Write figure tests.</li></ul> |
-|Jun 4,2018 - June 17, 2018 ( 2 weeks )| <ul><li>Complete writing tests for MGN and NRGF, resolve errors if any which cause test errors.</li><li>Write detailed documentation and implementing examples.</li><li>This period can act as buffer.</li><li>Write functions and utilities for OCCULT-2 algorithm if time permits.</li></ul>|
+| May 15, 2016 - May 21, 2016 <br/> ( 1 week ) | <ul><li>Work to setup CI and documentation running.</li><li>Port the already implemented code to main repository.</li></ul> |
+| May 21, 2018 -  June 3, 2018 <br/>( 2 weeks ) | <ul><li>Work upon the details of implementation, decide where various utilities live.</li><li>Compare with known implementations (IDL)</li><li>Write figure tests.</li></ul> |
+|Jun 4,2018 - June 17, 2018 <br/>( 2 weeks )| <ul><li>Complete writing tests for MGN and NRGF, resolve errors if any which cause test errors.</li><li>Write detailed documentation and implementing examples.</li><li>This period can act as buffer.</li><li>Write functions and utilities for OCCULT-2 algorithm if time permits.</li></ul>|
 ||**Part 2 starts**|
-|Jun 18,2018 - July 1, 2018 ( 2 weeks )|<ul><li>MGN and NRGF should be merged.</li><li>Implement all the utility functions for OCCULT-2.</li><li>Write tests if time permits.</li></ul>|
-|July 2,2018 - July 8, 2018 ( 1 week )|<ul><li>Complete OCCULT-2 tests and docs.</li><li>This week can be buffer if OCCULT-2 is not complete in previous 2 weeks.</li><li>Start working on deforest algrithm.</li></ul>|
-|July 9,2018 - July 22, 2018 ( 2 weeks )|<ul><li>Port the implementation of image resampling.</li><li>Discuss finer details of updating the implementation.</li></ul>|
-|July 23, 2018 - Aug 5,2018 ( 2 weeks )|<ul><li>Write tests and documentation for deforest implementation.</li><li>This period can be buffer for deforest implementation and testing.</li><li>Work on optional extras (soft morphological filtering).</li></ul>|
-|Aug 6, 2018 - Aug 14, 2018 (1 week )|<ul><li>Work on any leftover task.</li><li>Write tests for soft morphological filtering.</li></ul>|
+|Jun 18,2018 - July 1, 2018 <br/>( 2 weeks )|<ul><li>MGN and NRGF should be merged.</li><li>Implement all the utility functions for OCCULT-2.</li><li>Write tests if time permits.</li></ul>|
+|July 2,2018 - July 8, 2018 <br/>( 1 week )|<ul><li>Complete OCCULT-2 tests and docs.</li><li>This week can be buffer if OCCULT-2 is not complete in previous 2 weeks.</li><li>Start working on deforest algrithm.</li></ul>|
+|July 9,2018 - July 22, 2018 <br/>( 2 weeks )|<ul><li>Port the implementation of image resampling.</li><li>Discuss finer details of updating the implementation.</li></ul>|
+|July 23, 2018 - Aug 5,2018 <br/>( 2 weeks )|<ul><li>Write tests and documentation for deforest implementation.</li><li>This period can be buffer for deforest implementation and testing.</li><li>Work on optional extras (soft morphological filtering).</li></ul>|
+|Aug 6, 2018 - Aug 14, 2018 <br/>(1 week )|<ul><li>Work on any leftover task.</li><li>Write tests for soft morphological filtering.</li></ul>|
 
 
 ### Software packages to be used
