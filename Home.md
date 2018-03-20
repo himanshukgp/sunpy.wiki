@@ -117,7 +117,7 @@ def detect_loops():
    rmin: `astrophys.pix` / units of `pix`
           The minimum curvature radius for loop detection.
 
-   qmed: `float` 
+   q_base: `float` 
           The control factor that suppresses the data noise in the background. Ranges from 0 to 1.
           qmed=0 makes no change to the image, while qmed=1 makes image flat in the fainter half.
 
