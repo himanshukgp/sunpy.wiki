@@ -183,7 +183,7 @@ def erase_curve():
 	residual_image: `numpy.ndarray`
 ```
 and also some other functions on formation of bidirectional loop.
-
+<br/><br/>
 ## Timeline
 
 | Time Period        | Plan           |
