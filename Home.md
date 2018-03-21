@@ -53,7 +53,7 @@ This project is to create foundations of the **sunkit-image** a **Sunpy** affili
 
 1. **NRGF**
 
-   There is sharp decrease in brightness as we move `radially away` from solar core, this makes visualization of corona at few solar radii difficult. We want to have equal brightness throughout the loop to have better visualization. This problem is solved by Normalizing Radial Graded Filter(NRGF).
+   There is sharp decrease in brightness as we move `radially away` from center of the sun, this makes visualization of corona at few solar radii difficult. We want to have equal brightness throughout the loop to have better visualization. This problem is solved by Normalizing Radial Graded Filter(NRGF).
 
    Removal of background in white light total brightness observations. Processing of total brightness image require creation of a background which is then subtracted from any image and we get its content. The background image we use is a long term average of the unpolarized component of the LASCO C2 data. NRGF is the implementation of this formula.
 
