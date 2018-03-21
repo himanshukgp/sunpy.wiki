@@ -53,7 +53,7 @@ This project is to create foundations of the **sunkit-image** a **Sunpy** affili
 
 1. **NRGF**
 
-   There is sharp decrease in brightness as we move `radially away` from center of the sun, this makes visualization of corona at few solar radii difficult. We want to remove the radial gradient to reveal
+   There is sharp decrease in brightness as we move `radially away` from center of the Sun, this makes visualization of corona at few solar radii difficult. We want to remove the radial gradient to reveal
 coronal structure. This problem is solved by Normalizing Radial Graded Filter(NRGF).
 
    Removal of background in white light total brightness observations. Processing of total brightness image require creation of a background which is then subtracted from any image and we get its content. The background image we use is a long term average of the unpolarized component of the LASCO C2 data. NRGF is the implementation of this formula.
@@ -70,7 +70,7 @@ coronal structure. This problem is solved by Normalizing Radial Graded Filter(NR
 
    In MGN (Multiscale Gaussian Normalization) we first `locally normalize` image to standard deviation of one and mean zero. Then an `arctan` transformation is applied. We then take weighted mean of these images with various kernel sizes. Final image is a `weighted average` of this and a gamma transformed image.
 
-   This has been implemented by [Cadair](http://github.com/Cadair) in [this PR](https://github.com/sunpy/sunpy/pull/1899), we want to port it to main branch and add tests and documentations. There is also another implementation [here](https://git.ias.u-psud.fr/ebuchlin/aia-movie/blob/master/medocimage/mgn.py) by [Ebuchlin](https://github.com/ebuchlin). We have to compare both methods and maybe both can exist within this package.
+   This has been implemented by [Cadair](http://github.com/Cadair) in [this PR](https://github.com/sunpy/sunpy/pull/1899), we want to port it to main branch and add tests and documentations.  There is also another implementation [here](https://git.ias.u-psud.fr/ebuchlin/aia-movie/blob/master/medocimage/mgn.py) by [Ebuchlin](https://github.com/ebuchlin). We have to compare both methods and maybe both can exist within this package. We have to carefully spot the algorithmic differences among paper, its IDL version and the two python implementations. 
 <br/>
 
 
