@@ -66,7 +66,7 @@ coronal structure. This problem is solved by Normalizing Radial Graded Filter(NR
 
 2. **MGN**
 
-   EUV (Extreme Ultraviolet Images) images of the corona have a lot of details. The volume of data provided by AIA/SDO is so high that low-resolution images are often used as a starting point to find features of interest. In EUV images for various reasons the display range is dominated by the large difference between dark regions and the small bright regions near, or at, the base of active regions. Most of our image content is dark and hidden. A quick and easy way to reveal features is by taking square root (Gamma Transformation) or log at all the points of an image. To extract details in an entire image becomes a task of image processing. 
+   EUV (Extreme Ultraviolet Images) images of the corona have a lot of details. The volume of data provided by AIA/SDO is so high that low-resolution images are often used as a starting point to find features of interest. The higher-resolution data are then used for further analysis. In EUV images for various reasons the display range is dominated by the large difference between dark regions and the small bright regions near, or at, the base of active regions. Most of our image content is dark and hidden. A quick and easy way to reveal features is by taking square root (Gamma Transformation) or log at all the points of an image. To extract details in an entire image becomes a task of image processing. 
 
    In MGN (Multiscale Gaussian Normalization) we first `locally normalize` image to standard deviation of one and mean zero. Then an `arctan` transformation is applied. We then take weighted mean of these images with various kernel sizes. Final image is a `weighted average` of this and a gamma transformed image.
 
