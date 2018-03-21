@@ -53,7 +53,8 @@ This project is to create foundations of the **sunkit-image** a **Sunpy** affili
 
 1. **NRGF**
 
-   There is sharp decrease in brightness as we move `radially away` from center of the sun, this makes visualization of corona at few solar radii difficult. We want to have equal brightness throughout the loop to have better visualization. This problem is solved by Normalizing Radial Graded Filter(NRGF).
+   There is sharp decrease in brightness as we move `radially away` from center of the sun, this makes visualization of corona at few solar radii difficult. We want to remove the radial gradient to reveal
+coronal structure. This problem is solved by Normalizing Radial Graded Filter(NRGF).
 
    Removal of background in white light total brightness observations. Processing of total brightness image require creation of a background which is then subtracted from any image and we get its content. The background image we use is a long term average of the unpolarized component of the LASCO C2 data. NRGF is the implementation of this formula.
 
@@ -65,7 +66,7 @@ This project is to create foundations of the **sunkit-image** a **Sunpy** affili
 
 2. **MGN**
 
-   EUV (Extreme Ultraviolet Images) images of the corona have a lot of details. While visual inspection, we start with a low-resolution image. In EUV images for various reasons the display range is dominated by the large difference between dark regions and the small bright regions near, or at, the base of active regions. Most of our image content is dark and hidden. A quick and easy way to reveal features is by taking square root (Gamma Transformation) or log at all the points of an image. To extract details in an entire image becomes a task of image processing. 
+   EUV (Extreme Ultraviolet Images) images of the corona have a lot of details.The volume of data provided by AIA/SDO is so high that low-resolution images are often used as a starting point to find features of interest. In EUV images for various reasons the display range is dominated by the large difference between dark regions and the small bright regions near, or at, the base of active regions. Most of our image content is dark and hidden. A quick and easy way to reveal features is by taking square root (Gamma Transformation) or log at all the points of an image. To extract details in an entire image becomes a task of image processing. 
 
    In MGN (Multiscale Gaussian Normalization) we first `locally normalize` image to standard deviation of one and mean zero. Then an `arctan` transformation is applied. We then take weighted mean of these images with various kernel sizes. Final image is a `weighted average` of this and a gamma transformed image.
 
